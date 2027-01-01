@@ -2,11 +2,16 @@
 
 Una mod di Mario Kart Wii con gare lunghe, eventi casuali e oggetti nuovi, basata su [Pulsar](https://github.com/MelgMKW/Pulsar).
 
-**Stato:** in beta. L'ultima versione è la **0.3.1**: [scaricala qui](https://github.com/RangerQuelloVero/unhinged-gp/releases/latest), oppure usa il launcher [Bozo Wizard](https://github.com/RangerQuelloVero/Bozo-Wizard/releases/latest). Serve una tua copia di Mario Kart Wii: il gioco non è incluso.
+**Stato:** in beta. L'ultima versione è la **0.3.2**: [scaricala qui](https://github.com/RangerQuelloVero/unhinged-gp/releases/latest), oppure usa il launcher [Bozo Wizard](https://github.com/RangerQuelloVero/Bozo-Wizard/releases/latest). Serve una tua copia di Mario Kart Wii: il gioco non è incluso.
 
 Il codice della mod non si trova in questa pagina: qui si seguono le novità.
 
 ## Novità
+
+### 0.3.2 (1 gennaio)
+- **Derapata** che carica più in fretta, anche con la levetta tirata in basso.
+- Corretti un crash con la pioggia di oggetti e uno con «Entra subito online».
+- Da provare. **Aggiornate tutti** alla stessa versione. La versione PC va ricompilata.
 
 ### 0.3.1 (1 gennaio)
 - **Entra da un invito:** con [Bozo Wizard](https://github.com/RangerQuelloVero/Bozo-Wizard/releases/latest) puoi accettare un invito Discord ed entrare direttamente nella stanza del tuo amico. Chi ospita tiene Open Host attivo. Da provare.
